@@ -1,0 +1,11 @@
+anthropic
+python-dotenv
+curl-cffi
+beautifulsoup4
+readability-lxml
+Pillow
+edge-tts
+moviepy
+imageio-ffmpeg
+youtube-transcript-api
+yt-dlp

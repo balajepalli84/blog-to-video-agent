@@ -1,0 +1,4 @@
+https://www.ateam-oracle.com/who-can-vs-who-did-auditing-user-credentials-in-oci-iam
+https://www.ateam-oracle.com/preventing-stale-credentials-in-oci-iam-a-proactive-approach
+https://www.ateam-oracle.com/odbaws-faq-networking-configuration
+https://medium.com/@rgutierrez2004/zero-trust-ai-securing-oracle-select-ai-for-enterprise-data-part-1-3846c7bfec96
